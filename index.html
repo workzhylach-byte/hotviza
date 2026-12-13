@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>HotVisa — оформление виз во все страны мира</title>
+    <meta
+      name="description"
+      content="Визовый центр HotVisa в Москве. Направления, цены, этапы оформления виз, ВНЖ и карты АТЭС. Бесплатная консультация."
+    />
+    <link rel="icon" href="logo.svg" />
+    <link rel="preload" href="brussels.webp" as="image" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top">
+    <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+      <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7" /></symbol>
+      <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></symbol>
+      <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7" /></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5" /></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><path d="M3 5h18v16H3zM7 3v4m10-4v4M3 10h18" /></symbol>
+      <symbol id="i-people" viewBox="0 0 24 24">
+        <path
+          d="M8 8a4 4 0 1 0 8 0 4 4 0 1 0-8 0M5 21v-2a7 6 0 0 1 14 0v2M5 6a3 3 0 1 0 0 6m14-6a3 3 0 1 1 0 6M1 18q0-4 5-4m17 4q0-4-5-4"
+        />
+      </symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5zM14 2v6h5M9 12h6m-6 4h6" /></symbol>
+      <symbol id="i-star" viewBox="0 0 24 24">
+        <path d="m12 2 3.1 6.5 7 1-5 5 1.1 7L12 18l-6.2 3.5 1.1-7-5-5 7-1Z" />
+      </symbol>
+      <symbol id="i-globe" viewBox="0 0 24 24">
+        <path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M3 8h18M3 16h18M12 2q-9 10 0 20 9-10 0-20" />
+      </symbol>
+      <symbol id="i-id" viewBox="0 0 24 24">
+        <path d="M2 5h20v14H2zM6 10a2 2 0 1 0 4 0 2 2 0 1 0-4 0m-2 6q4-7 8 0m2-7h5m-5 4h5" />
+      </symbol>
+      <symbol id="i-card" viewBox="0 0 24 24"><path d="M1 5h22v14H1zM1 10h22m-7 5h4" /></symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 2q4 3 9 3 0 12-9 17Q3 17 3 5q5 0 9-3Z" />
+      </symbol>
+      <symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 12 21 3l-7 18-3-7-8-2Zm8 2L21 3" /></symbol>
+      <symbol id="i-eu" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 1 0-18 0" /></symbol>
+      <symbol id="i-lotus" viewBox="0 0 24 24">
+        <path d="M12 21Q3 12 12 3q9 9 0 18ZM8 9 2 7q-1 12 10 14 11-2 10-14l-6 2" />
+      </symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24">
+        <path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M12 6v6l4 2" />
+      </symbol>
+      <symbol id="i-rub" viewBox="0 0 24 24">
+        <path d="M2 12a10 10 0 1 0 20 0 10 10 0 1 0-20 0M10 18V6h3a3 3 0 0 1 0 6H8m0 3h6" />
+      </symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24">
+        <path d="M12 22S4 14 4 10a8 8 0 1 1 16 0c0 4-8 12-8 12ZM9 10a3 3 0 1 0 6 0 3 3 0 1 0-6 0" />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><path d="M2 4h20v16H2zM2 5l10 8 10-8" /></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24">
+        <path d="M5 2h4l2 6-3 2q2 4 6 6l2-3 6 2v4q0 3-4 3C11 21 3 13 2 6Q2 2 5 2Z" />
+      </symbol>
+      <symbol id="i-wa" viewBox="0 0 24 24">
+        <path d="M3 21l1.5-5a9.5 9.5 0 1 1 3.5 3.5L3 21ZM8 8q0 6 8 8m-8-8h1l1 2-1 1m4 4 1-2 2 1v2" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19" /></symbol>
+    </svg>
+    <header>
+      <div class="wrap">
+        <a class="logo" href="#top"><img src="logo.svg" alt="" />HotVisa</a>
+        <nav id="menu" aria-label="Главная навигация">
+          <details>
+            <summary>
+              Услуги <svg class="icon down" aria-hidden="true"><use href="#i-down" /></svg>
+            </summary>
+            <div>
+              <a href="#popular">Визы во все страны</a><a href="#us">Виза в США</a
+              ><a href="#apec">Карта АТЭС</a><a href="#services">Все услуги</a>
+            </div>
+          </details>
+          <details>
+            <summary>
+              Вид на жительство <svg class="icon down" aria-hidden="true"><use href="#i-down" /></svg>
+            </summary>
+            <div>
+              <a href="#residence">ВНЖ Испании и Греции</a><a href="#citizenship">Гражданство Израиля</a>
+            </div>
+          </details>
+          <a href="https://hot-visa.ru/novosti">Блог</a><a href="#about">О компании</a
+          ><a href="#contacts">Контакты</a><a href="https://hot-visa.ru/agentstvam">Для агентств</a>
+        </nav>
+        <a class="tel" href="tel:+74954191707">+7 (495) 419-17-07</a
+        ><button class="toggle" aria-expanded="false" aria-controls="menu" aria-label="Меню">
+          <svg class="icon menu" aria-hidden="true"><use href="#i-menu" /></svg
+          ><svg class="icon close" aria-hidden="true"><use href="#i-close" /></svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div class="intro">
+            <h1>
+              Оформление виз во все<br />
+              страны мира «ПОД КЛЮЧ»
+            </h1>
+            <ul class="checks">
+              <li>
+                <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                ><span>Любые типы виз</span>
+              </li>
+              <li>
+                <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                ><span>ВНЖ и гражданство</span>
+              </li>
+              <li>
+                <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                ><span>Сопровождение на всех этапах</span>
+              </li>
+            </ul>
+            <a class="cta" href="#consult" data-service=""
+              >Получить консультацию <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+          </div>
+          <aside>
+            <h2>Этапы получения визы</h2>
+            <ol>
+              <li>
+                <div>
+                  <h3>Оформление заявки</h3>
+                  <p>Оставьте заявку на сайте, мы свяжемся для консультации.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Заполнение анкеты</h3>
+                  <p>Подготовим и проверим все данные для подачи документов.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Подготовка и подача документов</h3>
+                  <p>Комплектуем и отправляем пакет документов.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Получение визы</h3>
+                  <p>Информируем о готовности и помогаем спланировать поездку.</p>
+                </div>
+              </li>
+            </ol>
+          </aside>
+          <div class="stats">
+            <div>
+              <svg class="icon calendar" aria-hidden="true"><use href="#i-calendar" /></svg
+              ><strong>20+</strong><span>лет опыта</span>
+            </div>
+            <div>
+              <svg class="icon people" aria-hidden="true"><use href="#i-people" /></svg><strong>32+</strong
+              ><span>партнёра <br />по всему миру</span>
+            </div>
+            <div>
+              <svg class="icon file" aria-hidden="true"><use href="#i-file" /></svg><strong>5 000+</strong
+              ><span>оформленных виз</span>
+            </div>
+            <div>
+              <svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg><strong>98,5%</strong
+              ><span
+                >довольных <br />
+                клиентов</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="wrap">
+        <section class="ratings">
+          <div>
+            <h2>Рейтинг и отзывы <br />наших клиентов</h2>
+            <p>Реальные оценки на независимых площадках</p>
+          </div>
+          <a
+            class="rating"
+            href="https://yandex.ru/maps/org/hotvisa/158406660388/reviews/"
+            target="_blank"
+            rel="noopener"
+            ><b><i class="ya">Я</i>Яндекс</b
+            ><strong
+              ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg> 5,0</strong
+            ><span>(317 отзывов)</span
+            ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg></a
+          ><a
+            class="rating"
+            href="https://2gis.ru/moscow/firm/70000001063212173/tab/reviews"
+            target="_blank"
+            rel="noopener"
+            ><b><i class="tree"></i>2ГИС</b
+            ><strong
+              ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg> 5,0</strong
+            ><span>(101 отзыв)</span><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+          ></a>
+        </section>
+        <section class="countries">
+          <h2>Список стран, <br />с которыми <br />мы работаем</h2>
+          <div class="minis">
+            <button class="destination" data-country="cn">
+              <img src="cn.webp" alt="" /><span
+                ><i class="flag f-cn" aria-hidden="true"></i><b>Китай<small>от 8 000 ₽</small></b></span
+              ></button
+            ><button class="destination" data-country="es">
+              <img src="spain.webp" alt="" /><span
+                ><i class="flag f-es" aria-hidden="true"></i><b>Испания<small>9 000 ₽</small></b></span
+              ></button
+            ><button class="destination" data-country="nz">
+              <img src="nz.webp" alt="" /><span
+                ><i class="flag f-nz" aria-hidden="true"></i
+                ><b>Новая Зеландия<small>от 15 000 ₽</small></b></span
+              ></button
+            ><button class="destination" data-country="ca">
+              <img src="toronto.webp" alt="" /><span
+                ><i class="flag f-ca" aria-hidden="true"></i><b>Канада<small>12 500 ₽</small></b></span
+              ></button
+            ><button class="destination" data-country="hu">
+              <img src="hu.webp" alt="" /><span
+                ><i class="flag f-hu" aria-hidden="true"></i><b>Венгрия<small>6 500 ₽</small></b></span
+              ></button
+            ><button class="destination" data-country="au">
+              <img src="au.webp" alt="" /><span
+                ><i class="flag f-au" aria-hidden="true"></i><b>Австралия<small>9 000 ₽</small></b></span
+              >
+            </button>
+          </div>
+        </section>
+        <div class="pills regions">
+          <a href="#directions" data-tab="asia"
+            ><svg class="icon lotus" aria-hidden="true"><use href="#i-lotus" /></svg>Виза в Азию</a
+          ><a href="#us"
+            ><svg class="icon id" aria-hidden="true"><use href="#i-id" /></svg>Виза в Америку</a
+          ><a href="#apec"
+            ><svg class="icon card" aria-hidden="true"><use href="#i-card" /></svg>Карта АТЭС</a
+          ><a href="#directions" data-tab="other"
+            ><svg class="icon plane" aria-hidden="true"><use href="#i-plane" /></svg>Виза в Австралию</a
+          ><a href="#directions" data-tab="europe"
+            ><svg class="icon eu" aria-hidden="true"><use href="#i-eu" /></svg>Виза в Европу</a
+          >
+        </div>
+        <section id="popular">
+          <h2>Популярные направления для получения виз</h2>
+          <div class="cards">
+            <article class="visa">
+              <div class="photo">
+                <img src="us.webp" alt="" />
+                <div class="badges">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 8 500 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 12 рабочих
+                    дней</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-us" aria-hidden="true"></i>
+                <h3>
+                  <button data-country="us">Соединённые Штаты<br />Америки (США)</button>
+                </h3>
+                <p>Для поездок с туристическими, деловыми и личными целями, а также для посещения близких.</p>
+              </div>
+            </article>
+            <article class="visa">
+              <div class="photo">
+                <img src="gb.webp" alt="" />
+                <div class="badges">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 12 000 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 12 рабочих
+                    дней</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-gb" aria-hidden="true"></i>
+                <h3><button data-country="gb">Великобритания</button></h3>
+                <p>
+                  Для посещения страны с целью туризма, обучения и работы, а также для тех, кто планирует
+                  длительное пребывание.
+                </p>
+              </div>
+            </article>
+            <article class="visa">
+              <div class="photo">
+                <img src="it.webp" alt="" />
+                <div class="badges">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 8 500 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 8 рабочих
+                    дней</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-it" aria-hidden="true"></i>
+                <h3><button data-country="it">Италия</button></h3>
+                <p>
+                  Для поездок в Италию поможем оформить шенгенскую визу и подготовить документы для подачи.
+                </p>
+              </div>
+            </article>
+            <article class="visa">
+              <div class="photo">
+                <img src="fr.webp" alt="" />
+                <div class="badges">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 8 500 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 12 рабочих
+                    дней</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-fr" aria-hidden="true"></i>
+                <h3><button data-country="fr">Франция</button></h3>
+                <p>Шенгенская виза для туризма, бизнеса и частных поездок по Европе.</p>
+              </div>
+            </article>
+            <article class="visa">
+              <div class="photo">
+                <img src="jp.webp" alt="" />
+                <div class="badges">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 6 500 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 5 рабочих
+                    дней</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-jp" aria-hidden="true"></i>
+                <h3><button data-country="jp">Япония</button></h3>
+                <p>Для познавательной и деловой поездки поможем оформить визу в Японию.</p>
+              </div>
+            </article>
+            <article class="visa">
+              <div class="photo">
+                <img src="gr.webp" alt="" />
+                <div class="badges">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 12 500 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 12 рабочих
+                    дней</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-gr" aria-hidden="true"></i>
+                <h3><button data-country="gr">Греция</button></h3>
+                <p>
+                  Шенгенская виза для туризма и деловых поездок по Греции и другим странам Шенгенской зоны.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="services">
+          <h2>Наши услуги</h2>
+          <div class="pills">
+            <a href="#directions"
+              ><svg class="icon globe" aria-hidden="true"><use href="#i-globe" /></svg>Визы во все страны</a
+            ><a href="#residence"
+              ><svg class="icon id" aria-hidden="true"><use href="#i-id" /></svg>ВНЖ</a
+            ><a href="#apec"
+              ><svg class="icon card" aria-hidden="true"><use href="#i-card" /></svg>Карта АТЭС</a
+            ><a href="#citizenship"
+              ><svg class="icon shield" aria-hidden="true"><use href="#i-shield" /></svg>Гражданство</a
+            ><a href="#directions" data-tab="europe"
+              ><svg class="icon eu" aria-hidden="true"><use href="#i-eu" /></svg>Визы в Европу</a
+            ><a href="#directions" data-tab="asia"
+              ><svg class="icon lotus" aria-hidden="true"><use href="#i-lotus" /></svg>Визы в Азию</a
+            >
+          </div>
+        </section>
+        <section class="why">
+          <h2>Почему выбирают нас?</h2>
+          <div class="features">
+            <article>
+              <img src="passport.webp" alt="" loading="lazy" />
+              <div class="body">
+                <h3>
+                  <svg class="icon id" aria-hidden="true"><use href="#i-id" /></svg>Профессионализм
+                </h3>
+                <p>Более 20 лет опыта в оформлении туристических, деловых и иммиграционных виз.</p>
+              </div>
+            </article>
+            <article>
+              <img src="papers.webp" alt="" loading="lazy" />
+              <div class="body">
+                <h3>
+                  <svg class="icon file" aria-hidden="true"><use href="#i-file" /></svg>Работа на результат
+                </h3>
+                <p>Адаптируем пакет документов под требования консульства и сопровождаем на всех этапах.</p>
+              </div>
+            </article>
+            <article>
+              <img src="card.webp" alt="" loading="lazy" />
+              <div class="body">
+                <h3>
+                  <svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>Оперативность
+                </h3>
+                <p>Отслеживаем сроки, действуем чётко и слаженно, чтобы вы получили визу в нужный срок.</p>
+              </div>
+            </article>
+            <article>
+              <img src="check.webp" alt="" loading="lazy" />
+              <div class="body">
+                <h3>
+                  <svg class="icon calendar" aria-hidden="true"><use href="#i-calendar" /></svg>Виза после
+                  отказа
+                </h3>
+                <p>
+                  Анализируем причины отказа, устраняем слабые места в деле и повышаем шансы на одобрение.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="split" id="us">
+          <div>
+            <h2>Виза в США от 12 500 ₽</h2>
+            <p>
+              При самостоятельном оформлении визы риск отказа возрастает. Наши специалисты помогут грамотно
+              подготовиться и подать документы на визу в США.
+            </p>
+            <ol>
+              <li>
+                <div>
+                  <h3>Ускоренный сбор документов</h3>
+                  <p>Помогаем собрать и подать полный пакет без ошибок.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Подготовка к интервью</h3>
+                  <p>Разработаем стратегию для успешного прохождения собеседования.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Запись в посольство</h3>
+                  <p>Забронируем для вас подходящую дату с учётом сроков поездки.</p>
+                </div>
+              </li>
+              <li>
+                <div>
+                  <h3>Бесконтактное консультирование</h3>
+                  <p>Ответим на вопросы и сообщим о результате получения визы.</p>
+                </div>
+              </li>
+            </ol>
+            <a class="cta" href="#consult" data-service="Виза в США"
+              >Получить консультацию <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+          </div>
+          <div class="photo">
+            <img src="street.webp" alt="Улица Нью-Йорка" loading="lazy" />
+            <div class="badges">
+              <span
+                ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 12 500 ₽</span
+              ><span
+                ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 12 рабочих
+                дней</span
+              >
+            </div>
+          </div>
+        </section>
+        <section id="residence">
+          <h2>Получение вида на жительство</h2>
+          <div class="cards">
+            <article class="visa">
+              <div class="photo">
+                <img src="es.webp" alt="" loading="lazy" />
+                <div class="badges reverse">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 380 000 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 3
+                    месяцев</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-es" aria-hidden="true"></i>
+                <h3><button data-country="res-es">ВНЖ Испании</button></h3>
+                <p>Поможем выбрать программу и собрать документы для переезда в Испанию.</p>
+              </div>
+            </article>
+            <article class="visa">
+              <div class="photo">
+                <img src="athens.webp" alt="" loading="lazy" />
+                <div class="badges reverse">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 360 000 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 6
+                    месяцев</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-gr" aria-hidden="true"></i>
+                <h3><button data-country="res-gr">ВНЖ Греции</button></h3>
+                <p>Подберём подходящий вариант получения вида на жительство в Греции.</p>
+              </div>
+            </article>
+            <article id="citizenship" class="visa">
+              <div class="photo">
+                <img src="il.webp" alt="" loading="lazy" />
+                <div class="badges reverse">
+                  <span
+                    ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 180 000 ₽</span
+                  ><span
+                    ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 6
+                    месяцев</span
+                  >
+                </div>
+              </div>
+              <div class="body">
+                <i class="flag f-il" aria-hidden="true"></i>
+                <h3><button data-country="res-il">Гражданство Израиля</button></h3>
+                <p>Получение гражданства через репатриацию для тех, у кого есть еврейские корни.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="apec">
+          <h2>Карта АТЭС в 18 стран Азии и Тихого океана</h2>
+          <div class="apec-layout">
+            <div>
+              <p>
+                Специальная карта для деловых поездок в страны Азиатско-Тихоокеанского региона сроком от 3 до
+                5 лет.
+              </p>
+              <ul class="checks">
+                <li>
+                  <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                  ><span>Одна карта для деловых поездок</span>
+                </li>
+                <li>
+                  <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                  ><span>Ускоренный контроль в аэропортах</span>
+                </li>
+                <li>
+                  <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                  ><span>Срок пребывания зависит от страны</span>
+                </li>
+                <li>
+                  <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                  ><span>Экономия средств на оформлении документов</span>
+                </li>
+                <li>
+                  <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                  ><span>Упрощённый пакет документов</span>
+                </li>
+              </ul>
+              <a href="https://hot-visa.ru/visas/ates" class="cta"
+                >Узнать подробнее <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow" /></svg
+              ></a>
+            </div>
+            <ul>
+              <li><i class="flag f-jp" aria-hidden="true"></i>Япония</li>
+              <li><i class="flag f-ph" aria-hidden="true"></i>Филиппины</li>
+              <li><i class="flag f-pe" aria-hidden="true"></i>Перу</li>
+              <li><i class="flag f-sg" aria-hidden="true"></i>Сингапур</li>
+              <li><i class="flag f-mx" aria-hidden="true"></i>Мексика</li>
+              <li><i class="flag f-id" aria-hidden="true"></i>Индонезия</li>
+              <li><i class="flag f-au" aria-hidden="true"></i>Австралия</li>
+              <li><i class="flag f-kr" aria-hidden="true"></i>Южная Корея</li>
+              <li><i class="flag f-th" aria-hidden="true"></i>Таиланд</li>
+              <li><i class="flag f-pg" aria-hidden="true"></i>Папуа — Новая Гвинея</li>
+              <li><i class="flag f-nz" aria-hidden="true"></i>Новая Зеландия</li>
+              <li><i class="flag f-my" aria-hidden="true"></i>Малайзия</li>
+              <li><i class="flag f-hk" aria-hidden="true"></i>Гонконг</li>
+              <li><i class="flag f-bn" aria-hidden="true"></i>Бруней</li>
+              <li><i class="flag f-tw" aria-hidden="true"></i>Тайвань</li>
+              <li><i class="flag f-cn" aria-hidden="true"></i>Китай</li>
+              <li><i class="flag f-vn" aria-hidden="true"></i>Вьетнам</li>
+              <li><i class="flag f-cl" aria-hidden="true"></i>Чили</li>
+            </ul>
+            <div class="photo">
+              <img src="buddha.webp" alt="Большой Будда в Гонконге" loading="lazy" />
+              <div class="badges">
+                <span
+                  ><svg class="icon rub" aria-hidden="true"><use href="#i-rub" /></svg>от 64 000 ₽</span
+                ><span
+                  ><svg class="icon clock" aria-hidden="true"><use href="#i-clock" /></svg>от 7–14 дней</span
+                >
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="directions">
+          <div class="tabline">
+            <h2>Оформление виз</h2>
+            <div class="tabs" aria-label="Регион">
+              <button aria-pressed="true" data-tab="europe" aria-controls="europe">Визы в Европу</button
+              ><button aria-pressed="false" data-tab="asia" aria-controls="asia">Визы в Азию</button
+              ><button aria-pressed="false" data-tab="other" aria-controls="other">
+                Визы в остальные страны
+              </button>
+            </div>
+          </div>
+          <div class="destinations" id="europe">
+            <button class="destination" data-country="fr">
+              <img src="paris.webp" alt="" /><span
+                ><i class="flag f-fr" aria-hidden="true"></i><b>Франция</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span></button
+            ><button class="destination" data-country="gr">
+              <img src="greece.webp" alt="" /><span
+                ><i class="flag f-gr" aria-hidden="true"></i><b>Греция</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span></button
+            ><button class="destination" data-country="es">
+              <img src="es.webp" alt="" /><span
+                ><i class="flag f-es" aria-hidden="true"></i><b>Испания</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span></button
+            ><button class="destination" data-country="pt">
+              <img src="pt.webp" alt="" /><span
+                ><i class="flag f-pt" aria-hidden="true"></i><b>Португалия</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span>
+            </button>
+          </div>
+          <div class="destinations" id="asia" hidden>
+            <button class="destination" data-country="cn">
+              <img src="cn.webp" alt="" /><span
+                ><i class="flag f-cn" aria-hidden="true"></i><b>Китай</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span></button
+            ><button class="destination" data-country="jp">
+              <img src="jp.webp" alt="" /><span
+                ><i class="flag f-jp" aria-hidden="true"></i><b>Япония</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span></button
+            ><button class="destination" data-country="il">
+              <img src="il.webp" alt="" /><span
+                ><i class="flag f-il" aria-hidden="true"></i><b>Израиль</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span>
+            </button>
+          </div>
+          <div class="destinations" id="other" hidden>
+            <button class="destination" data-country="us">
+              <img src="us.webp" alt="" /><span
+                ><i class="flag f-us" aria-hidden="true"></i><b>США</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span></button
+            ><button class="destination" data-country="ca">
+              <img src="toronto.webp" alt="" /><span
+                ><i class="flag f-ca" aria-hidden="true"></i><b>Канада</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span></button
+            ><button class="destination" data-country="au">
+              <img src="au.webp" alt="" /><span
+                ><i class="flag f-au" aria-hidden="true"></i><b>Австралия</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span></button
+            ><button class="destination" data-country="nz">
+              <img src="nz.webp" alt="" /><span
+                ><i class="flag f-nz" aria-hidden="true"></i><b>Новая Зеландия</b
+                ><svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg
+              ></span>
+            </button>
+          </div>
+        </section>
+        <section id="about">
+          <div>
+            <h2>Визовое агентство Hot Visa</h2>
+            <p>
+              Hot Visa — профессиональный визовый центр, оказывающий помощь в оформлении виз, разрешений,
+              паспортов с 2002 года.<br />Высокий профессионализм, глубокое знание законодательства и реальный
+              опыт помогают нам решать визовые задачи любой сложности.
+            </p>
+            <div class="numbers">
+              <div>
+                <svg class="icon people" aria-hidden="true"><use href="#i-people" /></svg><strong>32+</strong
+                ><span>партнёра <br />по всему миру</span>
+              </div>
+              <div>
+                <svg class="icon file" aria-hidden="true"><use href="#i-file" /></svg><strong>5 000+</strong
+                ><span>оформленных виз</span>
+              </div>
+              <div>
+                <svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg><strong>98,5%</strong
+                ><span
+                  >довольных <br />
+                  клиентов</span
+                >
+              </div>
+            </div>
+            <a class="cta" href="#consult" data-service=""
+              >Получить консультацию <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+          </div>
+          <a
+            class="office"
+            href="https://yandex.ru/maps/org/hotvisa/158406660388/"
+            target="_blank"
+            rel="noopener"
+            ><img src="door.webp" alt="Вход в здание" loading="lazy" /><img
+              src="hall.webp"
+              alt="Второй этаж"
+              loading="lazy"
+            /><img src="reception.webp" alt="Стойка регистрации HotVisa" loading="lazy" /><span
+              ><svg class="icon pin" aria-hidden="true"><use href="#i-pin" /></svg>Москва, ул. Лесная, 43,
+              офисы 221, 225</span
+            ></a
+          >
+        </section>
+        <section id="team">
+          <div>
+            <h2>Почему наша команда — это сила?</h2>
+            <p>
+              Более 20 лет мы собираем команду профессионалов, которые глубоко разбираются в визовых и
+              миграционных вопросах разных стран и сложных ситуациях.
+            </p>
+            <ul class="checks">
+              <li>
+                <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                ><span><b>Сильная экспертиза</b> — по всем направлениям</span>
+              </li>
+              <li>
+                <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                ><span><b>Внимание к деталям</b> — строгая проверка бумаг и контроль на всех этапах</span>
+              </li>
+              <li>
+                <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                ><span
+                  ><b>Работа в команде</b> — объединяем опыт специалистов для максимального результата</span
+                >
+              </li>
+              <li>
+                <svg class="icon check" aria-hidden="true"><use href="#i-check" /></svg
+                ><span><b>Прозрачность и честность</b> — чёткие условия, без скрытых платежей</span>
+              </li>
+            </ul>
+            <a class="cta" href="#consult" data-service=""
+              >Отправить заявку <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+          </div>
+          <div class="staff">
+            <div class="director">
+              <img src="director.webp" alt="Никос Икономидис" loading="lazy" />
+              <div>
+                Генеральный директор
+                <h3>Икономидис Никос Григорьевич</h3>
+              </div>
+            </div>
+            <div class="managers">
+              <article>
+                <img src="anton.webp" alt="" loading="lazy" />
+                <h3>Менеджер<br />Антон</h3>
+                Стаж в визах<br />и туризме<strong>900+</strong>
+              </article>
+              <article>
+                <img src="natalia.webp" alt="" loading="lazy" />
+                <h3>Менеджер<br />Наталия</h3>
+                Стаж в визах<br />и туризме<strong>200+</strong>
+              </article>
+              <article>
+                <img src="vika.webp" alt="" loading="lazy" />
+                <h3>Менеджер<br />Виктория</h3>
+                Стаж в визах<br />и туризме<strong>1200+</strong>
+              </article>
+              <article>
+                <img src="liza.webp" alt="" loading="lazy" />
+                <h3>Менеджер<br />Елизавета</h3>
+                Стаж в визах<br />и туризме<strong>1200+</strong>
+              </article>
+            </div>
+          </div>
+        </section>
+        <section id="reviews">
+          <div>
+            <h2>Отзывы наших клиентов</h2>
+            <a
+              class="rating"
+              href="https://yandex.ru/maps/org/hotvisa/158406660388/reviews/"
+              target="_blank"
+              rel="noopener"
+              ><b><em>Я</em>ндекс</b
+              ><strong
+                ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg> 5,0</strong
+              ><span>(317 отзывов)</span></a
+            ><a
+              class="rating"
+              href="https://2gis.ru/moscow/firm/70000001063212173/tab/reviews"
+              target="_blank"
+              rel="noopener"
+              ><b><i class="tree"></i>2ГИС</b
+              ><strong
+                ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg> 5,0</strong
+              ><span>(101 отзыв)</span></a
+            >
+            <p>«Мы гордимся каждой успешной историей сотрудничества. Это главная награда за нашу работу»</p>
+            <a href="https://yandex.ru/maps/org/hotvisa/158406660388/reviews/" class="all"
+              >Все отзывы <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow" /></svg
+            ></a>
+          </div>
+          <div class="slider" aria-label="Отзывы">
+            <div class="track" aria-live="polite">
+              <article>
+                <h3>Виза в Китай <i class="flag f-cn" aria-hidden="true"></i></h3>
+                <p>
+                  Огромное спасибо за проявленный профессионализм, оперативность и полное сопровождение на
+                  всех этапах! Виза получена без проблем.
+                </p>
+                <div>
+                  Евгений<br />12 июня 2024<span aria-label="5 звёзд"
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                  ></span>
+                </div>
+              </article>
+              <article>
+                <h3>Виза в Италию <i class="flag f-it" aria-hidden="true"></i></h3>
+                <p>
+                  Очень понравилась работа данного визового центра. Оформление визы прошло быстро и
+                  организованно.
+                </p>
+                <div>
+                  Артур<br />24 мая 2024<span aria-label="5 звёзд"
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                  ></span>
+                </div>
+              </article>
+              <article>
+                <h3>Виза в Германию <i class="flag f-de" aria-hidden="true"></i></h3>
+                <p>
+                  Немного сложная была ситуация, но обратились к ним. Грамотные ответы, всё подготовлено
+                  своевременно и внимательно.
+                </p>
+                <div>
+                  Владимир<br />20 марта 2024<span aria-label="5 звёзд"
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                    ><svg class="icon star" aria-hidden="true"><use href="#i-star" /></svg
+                  ></span>
+                </div>
+              </article>
+            </div>
+            <button class="next" aria-label="Следующий отзыв">
+              <svg class="icon right" aria-hidden="true"><use href="#i-right" /></svg>
+            </button>
+            <div class="dots">
+              <button aria-label="Отзыв 1" aria-pressed="true"></button
+              ><button aria-label="Отзыв 2" aria-pressed="false"></button
+              ><button aria-label="Отзыв 3" aria-pressed="false"></button>
+            </div>
+          </div>
+        </section>
+      </div>
+      <section id="consult">
+        <form>
+          <div class="flags">
+            <i class="flag f-us" aria-hidden="true"></i><i class="flag f-fr" aria-hidden="true"></i
+            ><i class="flag f-gb" aria-hidden="true"></i><i class="flag f-gr" aria-hidden="true"></i
+            ><i class="flag f-it" aria-hidden="true"></i><i class="flag f-jp" aria-hidden="true"></i>
+          </div>
+          <h2>Бесплатная визовая консультация</h2>
+          <p>
+            Оставьте свои данные, и менеджер свяжется с вами <br />в удобное время, ответит на вопросы и
+            подберёт оптимальное решение.
+          </p>
+          <div class="fields">
+            <label
+              >Направление визы<select id="service" required>
+                <option value="">Выберите услугу</option>
+                <option>Оформление визы</option>
+                <option>Виза в США</option>
+                <option>ВНЖ Испании</option>
+                <option>ВНЖ Греции</option>
+                <option>Гражданство Израиля</option>
+                <option>Карта АТЭС</option>
+                <option>Другая услуга</option>
+              </select></label
+            >
+            <label
+              >Ваше имя<input
+                id="name"
+                autocomplete="name"
+                maxlength="64"
+                placeholder="Алексей"
+                required
+                pattern=".*\S.*"
+            /></label>
+            <label
+              >Номер телефона<span class="number"
+                ><i class="flag f-ru" aria-hidden="true"></i
+                ><input
+                  id="phone"
+                  type="tel"
+                  inputmode="tel"
+                  autocomplete="tel"
+                  placeholder="+7 (000) 000-00-00"
+                  maxlength="24"
+                  required /></span
+            ></label>
+          </div>
+          <div class="send">
+            <label
+              ><input type="checkbox" required /><span
+                >Нажимая кнопку «Отправить запрос», я соглашаюсь с
+                <a href="https://hot-visa.ru/privacy" target="_blank" rel="noopener"
+                  >политикой конфиденциальности</a
+                ></span
+              ></label
+            ><button class="cta">
+              Отправить запрос <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow" /></svg>
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer id="contacts">
+      <div class="wrap">
+        <div>
+          <a class="logo" href="#top"><img src="logo.svg" alt="" />HotVisa</a>
+          <p>Визовый центр Hot Visa<br />Оформляем визы с 2002 года</p>
+        </div>
+        <div>
+          <b>Услуги</b><a href="#popular">Визы</a><a href="#residence">ВНЖ</a><a href="#apec">Карта АТЭС</a
+          ><a href="#citizenship">Гражданство</a>
+        </div>
+        <div>
+          <b>Направления</b><a href="#directions" data-tab="europe">Европа</a
+          ><a href="#directions" data-tab="asia">Азия</a
+          ><a href="#directions" data-tab="other">США и Канада</a
+          ><a href="#directions" data-tab="other">Австралия</a>
+        </div>
+        <div>
+          <b>О компании</b><a href="#about">О нас</a><a href="#team">Наша команда</a
+          ><a href="#reviews">Отзывы</a><a href="https://hot-visa.ru/novosti">Блог</a>
+        </div>
+        <div>
+          <b>Контакты</b
+          ><a href="tel:+74954191707"
+            ><svg class="icon phone" aria-hidden="true"><use href="#i-phone" /></svg>+7 (495) 419-17-07</a
+          ><a href="https://yandex.ru/maps/org/hotvisa/158406660388/"
+            ><svg class="icon pin" aria-hidden="true"><use href="#i-pin" /></svg>Москва, ул. Лесная, 43,<br />офисы
+            221, 225</a
+          ><a href="mailto:hot.visacenter@yandex.ru"
+            ><svg class="icon mail" aria-hidden="true"><use href="#i-mail" /></svg>hot.visacenter@yandex.ru</a
+          >
+        </div>
+        <div class="social">
+          <a aria-label="Telegram" href="https://t.me/hotvisa_team"
+            ><svg class="icon plane" aria-hidden="true"><use href="#i-plane" /></svg></a
+          ><a aria-label="WhatsApp" href="https://wa.me/79251171777"
+            ><svg class="icon wa" aria-hidden="true"><use href="#i-wa" /></svg></a
+          ><a aria-label="Электронная почта" href="mailto:hot.visacenter@yandex.ru"
+            ><svg class="icon mail" aria-hidden="true"><use href="#i-mail" /></svg
+          ></a>
+        </div>
+      </div>
+    </footer>
+    <dialog aria-labelledby="title">
+      <button class="dismiss" aria-label="Закрыть">
+        <svg class="icon close" aria-hidden="true"><use href="#i-close" /></svg>
+      </button>
+      <div class="detail"></div>
+      <h2 id="title"></h2>
+      <p></p>
+      <div class="actions"><a class="cta"></a><a class="more"></a></div>
+    </dialog>
+  </body>
+</html>
