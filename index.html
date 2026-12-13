@@ -11,7 +11,7 @@
     <link rel="icon" href="logo.svg" />
     <link rel="preload" href="brussels.webp" as="image" media="(min-width: 721px), (min-aspect-ratio: 4/5)" />
     <link rel="preload" href="brussels-mobile.webp" as="image" media="(max-width: 720px) and (aspect-ratio < 4/5)" />
-    <link rel="stylesheet" href="style.css?v=4" />
+    <link rel="stylesheet" href="style.css?v=5" />
     <script src="app.js" defer></script>
   </head>
   <body id="top">
@@ -242,6 +242,11 @@
             ><svg class="icon plane" aria-hidden="true"><use href="#i-plane" /></svg>Виза в Австралию</a
           ><a href="#directions" data-tab="europe"
             ><svg class="icon eu" aria-hidden="true"><use href="#i-eu" /></svg>Виза в Европу</a
+          ><a href="#consult" data-service="Банковские карты"
+            ><svg class="icon card" aria-hidden="true" viewBox="0 0 24 24">
+              <rect x="2" y="5" width="20" height="14" rx="3" />
+              <path d="M3 10h18M6 15h4m3 0h1" />
+            </svg>Банковские карты</a
           >
         </div>
         <section id="popular">
@@ -888,7 +893,7 @@
           </p>
           <div class="fields">
             <label
-              >Направление визы<select id="service" required>
+              >Услуга<select id="service" required>
                 <option value="">Выберите услугу</option>
                 <option>Оформление визы</option>
                 <option>Виза в США</option>
@@ -896,6 +901,7 @@
                 <option>ВНЖ Греции</option>
                 <option>Гражданство Израиля</option>
                 <option>Карта АТЭС</option>
+                <option>Банковские карты</option>
                 <option>Другая услуга</option>
               </select></label
             >
