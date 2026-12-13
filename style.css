@@ -1120,7 +1120,7 @@ aside h3 {
   background: #f0f0f3;
   border-radius: 0.8rem;
   min-height: 9.7rem;
-  padding: 0.14rem 0.5rem 0.48rem;
+  padding: 0.52rem 0.5rem 0.64rem;
 }
 .managers h3 {
   font-size: 0.9rem;
@@ -1132,8 +1132,11 @@ aside h3 {
 }
 .managers img {
   width: 4.2rem;
-  height: 3.1rem;
-  mix-blend-mode: multiply;
+  height: 4.2rem;
+  border-radius: 50%;
+  margin-bottom: 0.34rem;
+  background: white;
+  box-shadow: 0 2px 7px #0c203916;
 }
 #reviews {
   grid-template-columns: 27.6% 1fr;
@@ -1258,7 +1261,7 @@ aside h3 {
   width: 95%;
   max-width: 68.8rem;
   margin: auto;
-  background: url(prague.webp) center 49% / cover;
+  background: #21384d url("prague.webp?v=2") center 49% / cover no-repeat;
   padding: 0.88rem 1.08rem;
   border-radius: 1.7rem;
 }
@@ -2157,7 +2160,7 @@ button:active {
   }
   #consult {
     padding: 4.6rem 0.62rem 0.7rem;
-    background-position: 60% top;
+    background-position: 76% top;
   }
   form {
     padding: 1.1rem 0.93rem;
