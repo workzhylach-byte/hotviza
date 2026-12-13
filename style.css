@@ -335,7 +335,7 @@ nav details a {
   inset: 0;
   background:
     linear-gradient(105deg, #d5e6ffb0 0%, #fff9 7%, transparent 44%),
-    url(brussels.webp) center/100% 100% no-repeat;
+    url(brussels.webp) 50% 16% / cover no-repeat;
   z-index: -1;
   transform: translateY(var(--shift, 0));
   will-change: transform;
@@ -1642,8 +1642,9 @@ button:active {
     font-size: 0.95rem;
   }
   .hero:before {
-    background-size: cover;
-    background-position: 40% center;
+    background:
+      linear-gradient(#deebff 23%, transparent 42%),
+      url(brussels.webp) 52% bottom / auto max(78%, 33.4vw) no-repeat;
   }
   .stats {
     grid-column: 1/-1;
@@ -2309,9 +2310,6 @@ button:active {
   }
 }
 @media (min-width: 721px) and (max-width: 840px) {
-  .hero:before {
-    background-size: 100% 100%;
-  }
   .intro ul {
     width: fit-content;
     padding: 0.46rem 0.6rem 0.46rem 0;
